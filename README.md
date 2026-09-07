@@ -6,7 +6,7 @@
 
 **[About](#my-portfolio)** | **[Interests](#the-skills-i-am-interested-in-learning)** | **[Projects](#featured-projects)** | **[Tech Stack](#tech-stack)** | **[Contact Me](#get-in-touch)**
 
-**[BSIT](https://en.wikipedia.org/wiki/Bachelor_of_Science_in_Information_Technology)** Graduate at **[Holy Trinity College of General Santos City](https://htcgsc.edu.ph/)**, currently building alone my dream software **[Needle](https://github.com/bencariaga/needle)**, built with **[Tailwind CSS](https://tailwindcss.com/)**, **[TypeScript](https://www.typescriptlang.org/)**, **[Rust](https://www.rust-lang.org/)**, **[React.js](https://react.dev/)**, and **[Tauri](https://tauri.app/)**, with the visual simplicity of an **[audio editor](https://en.wikipedia.org/wiki/Audio_editing_software)** and the featural sophistication of a **[digital audio workstation (DAW)](https://en.wikipedia.org/wiki/Digital_audio_workstation)**.
+**[BSIT](https://en.wikipedia.org/wiki/Bachelor_of_Science_in_Information_Technology)** Graduate at **[Holy Trinity College of General Santos City](https://htcgsc.edu.ph/)**.
 
 ---
 
@@ -49,12 +49,6 @@ Showcasing my capabilities and the value I bring to potential clients and employ
 * **Tech Stack:** Laravel | MySQL | Alpine.js | Tailwind CSS
 * **Description:** A computer system designed for monitoring data of the Guidance and Testing Center (GTC) of the school and for notifying GTC employees and Holy Trinity College of General Santos City (HTCGSC) students.
 * **Link:** [Source Code](https://github.com/bencariaga/htcgsc-gorms)
-
-### Needle (Currently Being Worked On)
-
-* **Tech Stack:** Tailwind CSS | TypeScript | React | Rust | Tauri | C++ | JUCE
-* **Description:** A desktop app with the visual simplicity of an audio editor (like Audacity) and the featural sophistication of a DAW.
-* **Link:** [Source Code](https://github.com/bencariaga/needle)
 
 ---
 
@@ -133,7 +127,3 @@ Holy Trinity College of General Santos City | 2022 – 2026
 
 Have an interest to hire me as your employee or to do something else with me?  
 Send me an email directly on [Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=bencariaga13@gmail.com) or [Facebook Messenger](https://www.messenger.com/e2ee/t/1387250853134556).
-
----
-
-Built by Benhur Cariaga, with [Astro.js](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
