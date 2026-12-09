@@ -1,7 +1,7 @@
 # Benhur L. Cariaga
 
 **Junior Full-Stack Web Developer · PHP · Laravel · TALL Stack**  
-General Santos City, Philippines · Open to remote and onsite opportunities
+General Santos City, South Cotabato, Philippines · Open to remote and onsite opportunities
 
 [Portfolio](https://bencariaga.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/benhur-cariaga/) · [Email](mailto:bencariaga13@gmail.com)
 
@@ -62,8 +62,8 @@ An exploratory audio workstation project inspired by Audacity, investigating cle
 
 - **Systems & Low-Level Computing:** Exploring memory layout and performance through Rust, C, and C++.
 - **Application Security:** Studying secure authentication, input validation, and defensive coding.
-- **Music Production & Audio Software:** Electronic music, DJing, and interface design for audio tools (Needle DAW).
-- **Creative Writing:** Writing poetry, lyrics, short stories, and novels (Novel Book Maker).
+- **Music Production & Audio Software:** Enjoying music since the mid-2010s, experimenting with amateur remixes and mashups, learning Audacity since 2019, and exploring audio interface design through Needle DAW.
+- **Creative Writing:** Reading literary works and writing poems, lyrics, short stories, and novels—connected to Novel Book Maker.
 
 ---
 
